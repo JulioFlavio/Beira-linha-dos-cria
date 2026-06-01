@@ -1,16 +1,59 @@
-.seila{
-background-color: aliceblue;
+.formulario{
+    display: flex;
+ flex-direction: column;
+}
+.pai{
+border-radius: 20px;
+border: 5px solid rgb(253, 0, 0);
+font-family: arial ;
+font-size: 16px;
+background-color: rgb(121,245,231);
+width: 300px;
+height: 30px;
+text-align: center;    
+}
+
+
+.seila, .seilat, .seilar{
+background-color: rgb(177, 9, 255);
 width: 120px;
 height: 130px;
 }
-.seilat{
-    background-color: rgb(209, 209, 236);
+/* .seilat{
+    background-color: rgb(243, 243, 243);
 
 }
 .seilar{
-    background-color: rgb(255, 248, 248) ;
+    background-color: rgb(168, 168, 168) ;
+} */
+
+#nome, #email, #numeroWhatsApp{
+border-radius: 20px;
+border: 5px solid rgb(253, 0, 0);
+font-family: arial ;
+font-size: 16px;
+background-color: rgb(121,245,231);
+width: 300px;
+height: 30px;
+text-align: center;
 }
-.pai{
-    display: flex;
-    flex-direction: row;
+
+input::placeholder{ 
+    color: rgb(109, 63, 63);
+    font-size: 20px;
+
+}
+#y{
+    color: white;
+    background-color: rgb(255, 153, 0);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    border: 5px solid black;
+    border-radius: 10px;
+    text-align: center;
+    justify-self: center;
+}
+
+button:hover{
+
 }

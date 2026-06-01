@@ -55,5 +55,7 @@ input::placeholder{
 }
 
 button:hover{
-
+background-color: aqua;
+border: 6px solid yellow;
+color: green
 }
